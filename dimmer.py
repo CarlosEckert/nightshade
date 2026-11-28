@@ -602,8 +602,9 @@ class SliderPopup:
 # --------------------------------------------------------------------------- #
 # Tray icon
 # --------------------------------------------------------------------------- #
-def make_icon_image() -> "Image.Image":
-    """A half-filled circle: the usual 'brightness / contrast' symbol."""
+def make_icon_image():
+    """Returns the tray icon image: a half-filled circle, the usual
+    'brightness / contrast' symbol."""
     size = 64
     img = Image.new("RGBA", (size, size), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
